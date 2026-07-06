@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > This repository has been archived and is no longer maintained.
 
-This documentation has moved to CloudDocs.
+This documentation has moved to [CloudDocs](https://github.com/angrymonkeycloud/CloudDocs).
 
 Please use the updated Operations documentation here:
 
@@ -11,4 +11,4 @@ Please use the updated Operations documentation here:
 
 ---
 
-This repository remains available only for historical reference.
+This repository remains temporarily available only for historical reference.
